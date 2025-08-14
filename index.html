@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CV – ZOMAHOUN Emmanuella | Designer Digital</title>
+<meta name="description" content="CV web mobile-first de ZOMAHOUN Emmanuella – Designer Digital (Web, Mobile & Multimédia), UI/UX, no-code & création de contenus." />
+<style>
+:root{
+  --bg:#f7f9fc;
+  --txt:#222;
+  --muted:#555;
+  --acc1:#3F6569;
+  --acc2:#FF77AA;
+  --acc3:#FF6A00;
+  --card:#fff;
+  --br:12px;
+  --shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:Inter,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5;}
+a{color:inherit;text-decoration:none;}
+
+/* Topbar */
+.topbar{position:sticky;top:0;background:#fff;padding:12px 20px;display:flex;justify-content:center;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.1);z-index:10;}
+.topbar .brand{font-weight:700;font-size:1.5rem;color:var(--acc1);}
+
+/* Hero */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:60px 20px;}
+.hero .avatar{width:140px;height:140px;border-radius:50%;overflow:hidden;margin-bottom:20px;box-shadow:0 0 20px var(--acc2);}
+.hero .name{font-size:2rem;font-weight:700;color:var(--acc1);}
+.hero .subtitle{color:var(--muted);margin-bottom:16px;}
+.typewriter{font-weight:600;color:var(--acc3);min-height:1.8em;font-size:1.2rem;}
+
+/* Boutons */
+.btn{padding:12px 20px;border-radius:12px;border:none;cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px;margin:4px;}
+.btn-primary{background:linear-gradient(90deg,var(--acc1),var(--acc2));color:#fff;}
+.btn-secondary{border:2px solid var(--acc3);color:var(--acc3);}
+.btn:hover{opacity:.9;transform:translateY(-2px);transition:.3s;}
+
+/* Sections */
+.section{margin:40px 10px;max-width:900px;margin-left:auto;margin-right:auto;}
+.section h2{font-size:1.4rem;margin-bottom:16px;border-left:5px solid var(--acc3);padding-left:12px;color:var(--acc1);}
+.card{background:var(--card);border-radius:var(--br);padding:18px;margin-bottom:14px;box-shadow:var(--shadow);transition:.3s;}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(0,0,0,.15);}
+.kv{display:grid;grid-template-columns:1fr;gap:6px;}
+.chip{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--acc2);color:#fff;margin:4px 2px;}
+.list{margin-top:8px;padding-left:20px;}
+.muted{color:var(--muted);}
+
+/* Grid responsive */
+.grid{display:grid;gap:12px;}
+@media(min-width:720px){.grid-cols-2{grid-template-columns:1fr 1fr;}}
+
+/* Apparition au scroll */
+.reveal{opacity:0;transform:translateY(10px);transition:.5s ease;}
+.reveal.show{opacity:1;transform:none;}
+
+/* Responsive adjustments */
+@media(max-width:720px){
+  .hero .name{font-size:1.6rem;}
+  .hero .subtitle{font-size:1rem;}
+  .btn{padding:10px 16px;font-size:0.9rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="brand">MON CV WEB</div>
+</div>
+
+<!-- Hero -->
+<main>
+<div class="hero reveal">
+  <div class="avatar">
+    <img src="https://i.postimg.cc/BnY14QNy/am.jpg" alt="Profil Emmanuella" style="width:100%;height:100%;object-fit:cover;">
+  </div>
+  <div class="name">Emmanuella ZOMAHOUN</div>
+  <div class="subtitle">Designer UI/UX & Créatrice Digitale</div>
+  <div class="typewriter" id="typewriter"></div>
+  <div style="margin-top:20px;">
+    <a class="btn btn-primary" href="CV%20Manu.pdf" download="CV_Emmanuella_Zomahoun.pdf">📄 Télécharger le CV</a>
+    <a class="btn btn-secondary" href="mailto:zomahounmanu@gmail.com">✉️ Me contacter</a>
+  </div>
+</div>
+
+<!-- Profil -->
+<section class="section reveal">
+  <h2>Profil</h2>
+  <div class="card">
+    <p class="muted">Étudiante en Licence 3 Internet & Multimédia (IFRI), passionnée par le design d'interfaces et la création de contenus digitaux. Je conçois des expériences simples, esthétiques et efficaces.</p>
+    <div class="kv" style="margin-top:10px;">
+      <div><strong>Nom :</strong> Emmanuella ZOMAHOUN</div>
+      <div><strong>Date de naissance :</strong> 25 mars 2004</div>
+      <div><strong>Adresse :</strong> Dèkoungbé, Maison du peuple</div>
+      <div><strong>Téléphone :</strong> +229 01 63 26 42 98</div>
+      <div><strong>Email :</strong> <a href="mailto:zomahounmanu@gmail.com">zomahounmanu@gmail.com</a></div>
+      <div><strong>Portfolio :</strong> <a href="https://zollaempire.mystrikingly.com" target="_blank">zollaempire.mystrikingly.com ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Expériences -->
+<section class="section reveal">
+  <h2>Expériences</h2>
+  <div class="grid grid-cols-2">
+    <div class="card reveal">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;">
+        <strong>Designer UI/UX — Upsilon Consulting</strong>
+        <span class="muted">Avril – août 2025</span>
+      </div>
+      <ul class="list">
+        <li>Création de maquettes et prototypes (Figma) pour web et mobile.</li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;">
+        <strong>Stagiaire — KK SMARTCOM</strong>
+        <span class="muted">Août 2024 (1 mois)</span>
+      </div>
+      <ul class="list">
+        <li>Marketing digital</li>
+        <li>Graphisme</li>
+        <li>Création de contenu</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Formation -->
+<section class="section reveal">
+  <h2>Formation</h2>
+  <div class="grid grid-cols-2">
+    <div class="card reveal">
+      <div style="display:flex;justify-content:space-between">
+        <strong>Licence 3 Internet & Multimédia</strong><span class="muted">2024–2025 (en cours)</span>
+      </div>
+      <div class="muted">IFRI</div>
+    </div>
+    <div class="card reveal">
+      <div style="display:flex;justify-content:space-between">
+        <strong>Licence 2 Internet & Multimédia</strong><span class="muted">2023–2024</span>
+      </div>
+      <div class="muted">IFRI</div>
+    </div>
+    <div class="card reveal">
+      <div style="display:flex;justify-content:space-between">
+        <strong>Licence 1 Internet & Multimédia</strong><span class="muted">2022–2023</span>
+      </div>
+      <div class="muted">IFRI</div>
+    </div>
+  </div>
+</section>
+
+<!-- Compétences -->
+<section class="section reveal">
+  <h2>Compétences</h2>
+  <div class="card">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <span class="chip">Figma & UI/UX</span>
+      <span class="chip">Canva & Graphisme</span>
+      <span class="chip">No-Code & Hybride</span>
+      <span class="chip">InDesign & Mise en page</span>
+      <span class="chip">Marketing Digital</span>
+      <span class="chip">Création de contenus</span>
+      <span class="chip">FR / EN</span>
+    </div>
+  </div>
+</section>
+
+<!-- Réalisations & Liens -->
+<section class="section reveal">
+  <h2>Réalisations & Liens</h2>
+  <div class="grid">
+    <a class="card reveal" href="https://bellafrique.mystrikingly.com" target="_blank">Site no‑code – bellafrique.mystrikingly.com ↗</a>
+    <a class="card reveal" href="https://zollaempire.mystrikingly.com" target="_blank">Portfolio – zollaempire.mystrikingly.com ↗</a>
+    <a class="card reveal" href="https://purple-lion-k8x6vc.mystrikingly.com" target="_blank">Portfolio (alt) – purple-lion-k8x6vc.mystrikingly.com ↗</a>
+    <a class="card reveal" href="https://www.figma.com/proto/70EfAentqLUryEta4guMWX/Untitled?node-id=36-18" target="_blank">Maquette app mobile – Figma (v1) ↗</a>
+    <a class="card reveal" href="https://www.figma.com/proto/MUyFzLdKDND2ucflwXP7w4/Untitled?node-id=0-1" target="_blank">Maquette app mobile – Figma (v2) ↗</a>
+    <a class="card reveal" href="https://www.canva.com/design/DAGOwPdYen8/NL8P15FTuXfMbBeeiB3zyQ/watch" target="_blank">Storytelling photographe – Canva ↗</a>
+  </div>
+</section>
+</main>
+
+<script>
+// Machine à écrire
+const phrases = [
+  "Designer Digital : Web, Mobile & Multimédia",
+  "UI/UX Designer",
+  "Créatrice de contenus",
+  "Spécialiste No-Code"
+];
+
+function typer(el, items, speed=40, hold=1200){
+  let i=0,j=0,dir=1,t;
+  const run = ()=>{
+    const full = items[i];
+    j += dir;
+    el.textContent = full.slice(0,j);
+    if(dir>0 && j===full.length){dir=0;t=setTimeout(()=>{dir=-1;run()}, hold);return;}
+    if(dir<0 && j===0){dir=1;i=(i+1)%items.length;}
+    t=setTimeout(run, dir?speed:30);
+  }
+  run();
+  return ()=>clearTimeout(t);
+}
+const tw1=document.getElementById('typewriter');
+if(tw1) typer(tw1, phrases);
+
+// Scroll reveal
+const io = new IntersectionObserver(entries=>{
+  for(const e of entries) if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
+
